@@ -2,6 +2,8 @@
 
 **An AI front desk for clinics: reply to every inquiry, answer every call, and book more patients.**
 
+**[Live](https://lumora-five-silk.vercel.app/)** · **[View on GitHub](https://github.com/waseemwaheed-dev/Lumora)**
+
 ![Lumora landing page hero](docs/screenshots/hero.jpg)
 
 ## About
